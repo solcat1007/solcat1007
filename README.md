@@ -32,7 +32,7 @@
 ## 🚀 我在做什么
 
 ### 1. 🧠 专家系统系列
-自研 SOLCAT 推理内核，完整实现产生式规则系统的核心能力：正向链 / 反向链推理、MYCIN 确定度因子（CF）合成、优先级冲突消解、解释追踪、知识库序列化。在医疗问诊、宠物健康、植物病虫害、汽车故障、菜谱搭配、职业规划、安全研判、逻辑谜题等 10 余个场景落地，并配有一体化的可视化开发工作台。
+自研 SOLCAT 推理内核，完整实现产生式规则系统的核心能力：正向链 / 反向链推理、MYCIN 确定度因子（CF）合成、优先级冲突消解、解释追踪、知识库序列化。已落地 **27 个专家系统应用**（医疗问诊、宠物健康、植物病虫害、汽车故障、菜谱搭配、职业规划、安全研判、逻辑谜题、国际象棋、水族生态等），每个应用复用逐字节一致的共享 `engine.js` 内核并配备 3,600 条由规则派生的案例资料库；另有可视化开发工作台 `expert-studio` 与 Python 教学内核 `expert-system`。
 
 ### 2. 🤖 AI Agent Skills
 面向 Claude Code / WorkBuddy 等 Agent CLI 的技能包，包含 143 题的海龟汤（水平思考谜题）主持人，以及摄影后期、设计成长等场景化方法论。
@@ -57,24 +57,37 @@ Three.js 3D 中国文旅地图、国风水墨横版跑酷（18 个历史时代�
 | [🧰 mini-tools](https://github.com/solcat1007/mini-tools) | 29 个纯前端实用工具集 |
 | [🏯 sushixing](https://github.com/solcat1007/sushixing) | 溯世行 · 国风水墨横版跑酷（Canvas） |
 | [🎲 game-minimal](https://github.com/solcat1007/game-minimal) | 极简禅意 · 6 款白底黑线单文件小游戏 |
+| [🎵 gem-music-archive](https://github.com/solcat1007/gem-music-archive) | G.E.M. 音乐档案馆 · 30 首代表作在线播放 |
 
 ## 🧠 专家系统矩阵
 
-所有 `*-expert` 项目共用同一套 SOLCAT 推理内核（正向链 / 反向链 / MYCIN CF / 冲突消解 / 解释追踪）：
+所有 `*-expert` 项目共用同一套 SOLCAT 推理内核（正向链 / 反向链 / MYCIN CF / 冲突消解 / 解释追踪），规则 CF 落在 0.6–0.99；规则数按各仓库 `kb.json` 实时核对（2026-12-05）：
 
-| 项目 | 领域 | 规则数 |
-| :--- | :--- | :---: |
-| [med-expert](https://github.com/solcat1007/med-expert) | 🏥 常见症状问诊 | 20+ |
-| [pet-expert](https://github.com/solcat1007/pet-expert) | 🐾 猫狗健康问诊 | 26 |
-| [plant-expert](https://github.com/solcat1007/plant-expert) | 🌱 植物病虫害诊断 | — |
-| [car-expert](https://github.com/solcat1007/car-expert) | 🚗 汽车故障诊断 | 32 |
-| [chef-expert](https://github.com/solcat1007/chef-expert) | 🍳 菜谱搭配 | 28 |
-| [career-expert](https://github.com/solcat1007/career-expert) | 💼 IT 职业规划 | 27 |
-| [sec-expert](https://github.com/solcat1007/sec-expert) | 🔒 网络安全事件研判 | — |
-| [logic-puzzle-expert](https://github.com/solcat1007/logic-puzzle-expert) | 🧩 逻辑推理谜题 | 21 × 3 |
-| [expert-lottery](https://github.com/solcat1007/expert-lottery) | 🎰 规则驱动抽奖 | 15 |
+| 项目 | 领域 | 规则数 | 项目 | 领域 | 规则数 |
+| :--- | :--- | :---: | :--- | :--- | :---: |
+| [med-expert](https://github.com/solcat1007/med-expert) | 🏥 常见症状问诊 | 26 | [emergency-expert](https://github.com/solcat1007/emergency-expert) | 🚑 急救处置指导 | 29 |
+| [pet-expert](https://github.com/solcat1007/pet-expert) | 🐾 猫狗健康问诊 | 26 | [psychology-expert](https://github.com/solcat1007/psychology-expert) | 🧘 心理调适 | 27 |
+| [plant-expert](https://github.com/solcat1007/plant-expert) | 🌱 植物病虫害诊断 | 26 | [photo-expert](https://github.com/solcat1007/photo-expert) | 📷 摄影参数诊断 | 22 |
+| [car-expert](https://github.com/solcat1007/car-expert) | 🚗 汽车故障诊断 | 32 | [music-expert](https://github.com/solcat1007/music-expert) | 🎼 音乐学习诊断 | 21 |
+| [chef-expert](https://github.com/solcat1007/chef-expert) | 🍳 菜谱搭配 | 28 | [astronomy-expert](https://github.com/solcat1007/astronomy-expert) | 🔭 天文观测诊断 | 21 |
+| [career-expert](https://github.com/solcat1007/career-expert) | 💼 IT 职业规划 | 27 | [weather-expert](https://github.com/solcat1007/weather-expert) | 🌦 天气现象研判 | 21 |
+| [sec-expert](https://github.com/solcat1007/sec-expert) | 🔒 网络安全事件研判 | 25 | [chess-expert](https://github.com/solcat1007/chess-expert) | ♟ 国际象棋局面诊断 | 28 |
+| [logic-puzzle-expert](https://github.com/solcat1007/logic-puzzle-expert) | 🧩 逻辑推理谜题 | 21 | [language-expert](https://github.com/solcat1007/language-expert) | 🈶 外语学习诊断 | 21 |
+| [legal-expert](https://github.com/solcat1007/legal-expert) | ⚖️ 法律咨询 | 29 | [coffee-expert](https://github.com/solcat1007/coffee-expert) | ☕ 咖啡冲煮诊断 | 21 |
+| [financial-expert](https://github.com/solcat1007/financial-expert) | 💰 个人理财规划 | 28 | [tea-expert](https://github.com/solcat1007/tea-expert) | 🍵 茶叶冲泡诊断 | 21 |
+| [fitness-expert](https://github.com/solcat1007/fitness-expert) | 🏃 健身训练 | 28 | [nutrition-expert](https://github.com/solcat1007/nutrition-expert) | 🥗 营养膳食诊断 | 21 |
+| [dba-expert](https://github.com/solcat1007/dba-expert) | 🗄 数据库故障诊断 | 26 | [aquarium-expert](https://github.com/solcat1007/aquarium-expert) | 🐠 水族箱生态诊断 | 22 |
+| [network-expert](https://github.com/solcat1007/network-expert) | 🌐 网络故障诊断 | 26 | [study-expert](https://github.com/solcat1007/study-expert) | 📚 学习方法诊断 | 27 |
+| [devops-expert](https://github.com/solcat1007/devops-expert) | 🛠 DevOps 故障排查 | 26 | | | |
 
-> 以上均为科普 / 教学演示项目，不构成医疗、维修、安全或职业方面的专业建议。
+另有 [expert-lottery](https://github.com/solcat1007/expert-lottery)（🎰 规则驱动抽奖，15 条规则）作为内核的趣味应用。
+
+> 以上均为科普 / 教学演示项目，不构成医疗、维修、安全、法律、金融或职业方面的专业建议。
+
+## 🔗 在线预览
+
+- 🎵 [G.E.M. 邓紫棋音乐档案馆](https://solcat1007.github.io/gem-music-archive/) · 30 首代表作 · 滚动歌词 · MV 背景
+- 💻 [Windows 7 网页仿真桌面](https://solcat1007.github.io/win7-web/) · 12 个可交互应用
 
 ## 📊 GitHub Stats
 
