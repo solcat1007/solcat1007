@@ -32,7 +32,7 @@
 ## 🚀 我在做什么
 
 ### 1. 🧠 专家系统系列
-自研 SOLCAT 推理内核，完整实现产生式规则系统的核心能力：正向链 / 反向链推理、MYCIN 确定度因子（CF）合成、优先级冲突消解、解释追踪、知识库序列化。已落地 **28 个专家系统应用**（医疗问诊、宠物健康、植物病虫害、汽车故障、菜谱搭配、职业规划、安全研判、逻辑谜题、国际象棋、水族生态等），每个应用复用逐字节一致的共享 `engine.js` 内核并配备 3,600 条由规则派生的案例资料库；另有可视化开发工作台 `expert-studio` 与 Python 教学内核 `expert-system`。
+自研 SOLCAT 推理内核，完整实现产生式规则系统的核心能力：正向链 / 反向链推理、MYCIN 确定度因子（CF）合成、优先级冲突消解、解释追踪、知识库序列化。已落地 **29 个专家系统应用**（医疗问诊、宠物健康、植物病虫害、汽车故障、菜谱搭配、职业规划、安全研判、逻辑谜题、国际象棋、水族生态等），每个应用复用逐字节一致的共享 `engine.js` 内核并配备 3,600 条由规则派生的案例资料库；另有可视化开发工作台 `expert-studio` 与 Python 教学内核 `expert-system`。
 
 ### 2. 🤖 AI Agent Skills
 面向 Claude Code / WorkBuddy 等 Agent CLI 的技能包，包含 143 题的海龟汤（水平思考谜题）主持人，以及摄影后期、设计成长等场景化方法论。
@@ -79,6 +79,7 @@ Three.js 3D 中国文旅地图、国风水墨横版跑酷（18 个历史时代�
 | [dba-expert](https://github.com/solcat1007/dba-expert) | 🗄 数据库故障诊断 | 26 | [aquarium-expert](https://github.com/solcat1007/aquarium-expert) | 🐠 水族箱生态诊断 | 22 |
 | [network-expert](https://github.com/solcat1007/network-expert) | 🌐 网络故障诊断 | 26 | [study-expert](https://github.com/solcat1007/study-expert) | 📚 学习方法诊断 | 27 |
 | [devops-expert](https://github.com/solcat1007/devops-expert) | 🛠 DevOps 故障排查 | 26 | [fishing-expert](https://github.com/solcat1007/fishing-expert) | 🎣 钓鱼鱼情研判 | 22 |
+| [baking-expert](https://github.com/solcat1007/baking-expert) | 🧁 烘焙翻车诊断 | 22 |  |  |  |
 
 另有 [expert-lottery](https://github.com/solcat1007/expert-lottery)（🎰 规则驱动抽奖，15 条规则）作为内核的趣味应用。
 
