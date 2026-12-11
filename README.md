@@ -73,7 +73,7 @@ Three.js 3D 中国文旅地图、国风水墨横版跑酷（18 个历史时代�
 | [career-expert](https://github.com/solcat1007/career-expert) | 💼 IT 职业规划 | 27 | [weather-expert](https://github.com/solcat1007/weather-expert) | 🌦 天气现象研判 | 21 |
 | [sec-expert](https://github.com/solcat1007/sec-expert) | 🔒 网络安全事件研判 | 25 | [chess-expert](https://github.com/solcat1007/chess-expert) | ♟ 国际象棋局面诊断 | 28 |
 | [logic-puzzle-expert](https://github.com/solcat1007/logic-puzzle-expert) | 🧩 逻辑推理谜题 | 21 | [language-expert](https://github.com/solcat1007/language-expert) | 🈶 外语学习诊断 | 21 |
-| [legal-expert](https://github.com/solcat1007/legal-expert) | ⚖️ 法律咨询 | 29 | [coffee-expert](https://github.com/solcat1007/coffee-expert) | ☕ 咖啡冲煮诊断 | 21 |
+| [legal-expert](https://github.com/solcat1007/legal-expert) | ⚖️ 法律咨询 | 29 | [coffee-expert](https://github.com/solcat1007/coffee-expert) | ☕ 咖啡冲煮诊断 | 26 |
 | [financial-expert](https://github.com/solcat1007/financial-expert) | 💰 个人理财规划 | 28 | [tea-expert](https://github.com/solcat1007/tea-expert) | 🍵 茶叶冲泡诊断 | 21 |
 | [fitness-expert](https://github.com/solcat1007/fitness-expert) | 🏃 健身训练 | 28 | [nutrition-expert](https://github.com/solcat1007/nutrition-expert) | 🥗 营养膳食诊断 | 21 |
 | [dba-expert](https://github.com/solcat1007/dba-expert) | 🗄 数据库故障诊断 | 26 | [aquarium-expert](https://github.com/solcat1007/aquarium-expert) | 🐠 水族箱生态诊断 | 22 |
