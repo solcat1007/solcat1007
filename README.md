@@ -57,7 +57,6 @@ Three.js 3D 中国文旅地图、国风水墨横版跑酷（18 个历史时代�
 | [🧰 mini-tools](https://github.com/solcat1007/mini-tools) | 29 个纯前端实用工具集 |
 | [🏯 sushixing](https://github.com/solcat1007/sushixing) | 溯世行 · 国风水墨横版跑酷（Canvas） |
 | [🎲 game-minimal](https://github.com/solcat1007/game-minimal) | 极简禅意 · 6 款白底黑线单文件小游戏 |
-| [🎵 gem-music-archive](https://github.com/solcat1007/gem-music-archive) | G.E.M. 音乐档案馆 · 30 首代表作在线播放 |
 
 ## 🧠 专家系统矩阵
 
@@ -89,7 +88,6 @@ Three.js 3D 中国文旅地图、国风水墨横版跑酷（18 个历史时代�
 
 ## 🔗 在线预览
 
-- 🎵 [G.E.M. 邓紫棋音乐档案馆](https://solcat1007.github.io/gem-music-archive/) · 30 首代表作 · 滚动歌词 · MV 背景
 - 💻 [Windows 7 网页仿真桌面](https://solcat1007.github.io/win7-web/) · 12 个可交互应用
 - 🗺️ [晴途 v2 · 3D 中国文旅地图](https://solcat1007.github.io/qingtu-travel-v2/) · Vue 3 + Three.js
 - 🏭 [专家系统可视化工作台](https://solcat1007.github.io/expert-studio/)
