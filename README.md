@@ -3,6 +3,7 @@
 </h1>
 
 <p align="center">
+  <a href="https://solcat1007.github.io/"><img src="https://img.shields.io/badge/Portal-solcat1007.github.io-b45309?style=flat-square&logo=googlechrome&logoColor=white" /></a>
   <a href="https://github.com/solcat1007"><img src="https://img.shields.io/badge/GitHub-solcat1007-181717?style=flat-square&logo=github" /></a>
   <img src="https://komarev.com/ghpvc/?username=solcat1007&style=flat-square&color=58a6ff" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/solcat1007?style=flat-square&color=236ad3&labelColor=1155ba&label=Followers" />
@@ -11,6 +12,8 @@
 ## 关于我
 
 专注 **专家系统与规则引擎**、**AI Agent 工具**、**纯前端零依赖应用** 的开发者。习惯把复杂逻辑做成点开就能用的东西，喜欢在每个项目里藏一个 ASCII 署名彩蛋。
+
+- 🧭 **个人开源作品总门户与实时 MYCIN 推理演算台**：**[https://solcat1007.github.io/](https://solcat1007.github.io/)**
 
 ## 🔧 技术栈
 
@@ -27,40 +30,46 @@
   <img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" />
 </p>
 
-**领域专长**：专家系统 · 产生式规则 · MYCIN 确信度因子 · 正向 / 反向链推理 · AI Agent Skills
+**领域专长**：专家系统 · 产生式规则 · MYCIN 确信度因子 · 知识库静态验证 · 正向 / 反向链推理 · AI Agent Skills
 
 ## 🚀 我在做什么
 
-### 1. 🧠 专家系统系列
-自研 SOLCAT 推理内核，完整实现产生式规则系统的核心能力：正向链 / 反向链推理、MYCIN 确定度因子（CF）合成、优先级冲突消解、解释追踪、知识库序列化。已落地 **33 个专家系统应用**（医疗问诊、宠物健康、植物病虫害、汽车故障、菜谱搭配、职业规划、安全研判、逻辑谜题、国际象棋、水族生态、护肤诊断等），每个应用复用逐字节一致的共享 `engine.js` 内核并配备 3,600 条由规则派生的案例资料库；另有可视化开发工作台 `expert-studio` 与 Python 教学内核 `expert-system`。
+### 1. 🧠 专家系统工程体系
+自研 SOLCAT 推理内核，完整实现产生式规则系统的核心能力：正向链 / 反向链推理、MYCIN 确定度因子（CF）合成、优先级冲突消解、解释追踪、知识库序列化。目前已形成完整三层体系：
+- **内核层**：Python 推理内核 `expert-system`（支持 `pip install` 与 CLI Shell）与浏览器端同源 `engine.js`
+- **工具链层**：可视化规则 IDE `expert-studio` + 产生式知识库静态一致性审计器 `solcat-kb-audit`（环路检测 / 矛盾死规则识别 / DAG 可视化）
+- **应用层**：**33+1 个领域专家系统**（医疗问诊、急救演练、DevOps 排障、汽车故障、国际象棋、水族生态、护肤诊断等），配备 3,600 条由规则派生的案例资料库
 
 ### 2. 🤖 AI Agent Skills
 面向 Claude Code / WorkBuddy 等 Agent CLI 的技能包，包含 143 题的海龟汤（水平思考谜题）主持人，以及摄影后期、设计成长等场景化方法论。
 
-### 3. 🛠️ 纯前端零依赖工具
-单文件 HTML / PWA，零构建、零依赖、离线可用。计算器、密码生成器、单位换算、番茄钟、便签本、像素画板、打字测速等 30 余个。
+### 3. 🛠️ 纯前端零依赖工具与多语言对拍
+单文件 HTML / PWA，零构建、零依赖、离线可用（计算器、密码生成器、单位换算、番茄钟、便签本、像素画板、打字测速等 30 余个）；另有 Go / C / C++ / C# / Rust / Java 六语言同构实现与自动化对拍项目 `polyglot-tools`。
 
 ### 4. 🎮 Web 3D 与游戏
-Three.js 3D 中国文旅地图、国风水墨横版跑酷（18 个历史时代关卡）、Windows 7 网页仿真桌面、极简禅意小游戏合集。
+Three.js 3D 中国文旅与全国交通地图（晴途 v3）、国风水墨横版跑酷（18 个历史时代关卡）、Windows 7 网页仿真桌面、极简禅意小游戏合集。
 
 ## ⭐ 代表项目
 
 | 项目 | 一句话 |
 | :--- | :--- |
-| [🗺️ qingtu-travel-v2](https://github.com/solcat1007/qingtu-travel-v2) | 3D 中国文旅地图 · Vue 3 + Vite + Three.js，零后端纯静态站点 |
+| [🧭 solcat1007.github.io](https://github.com/solcat1007/solcat1007.github.io) | SOLCAT 推理工坊总门户 · 首屏实时 MYCIN 演算台 + 65+ 开源仓库检索与页内预览 |
+| [🗺️ qingtu-travel-v2](https://github.com/solcat1007/qingtu-travel-v2) | 晴途 v3 · 3D 中国文旅与全国交通地图（Vue 3 + Vite + Three.js，396 景区 + 24 城地铁） |
+| [🏭 expert-studio](https://github.com/solcat1007/expert-studio) | 专家系统可视化工作台 IDE：图形化编辑规则、实时推理沙盒、CLI 工具链 |
+| [🔍 solcat-kb-audit](https://github.com/solcat1007/solcat-kb-audit) | 产生式知识库静态一致性审计器：循环依赖环检测、矛盾死规则识别、DAG 拓扑图 |
+| [⚙️ expert-system](https://github.com/solcat1007/expert-system) | SOLCAT 专家系统推理内核（Python 零依赖包，正向/反向链 + MYCIN CF） |
 | [💡 open-problems-in-cs](https://github.com/solcat1007/open-problems-in-cs) | 计算机科学 100 个开放问题的结构化研究档案库 |
-| [🏭 expert-studio](https://github.com/solcat1007/expert-studio) | 专家系统可视化工作台：图形化编辑规则、实时推理沙盒 |
-| [⚙️ expert-system](https://github.com/solcat1007/expert-system) | SOLCAT 专家系统内核（Python，零依赖，可教学） |
-| [🎯 solcat-skills](https://github.com/solcat1007/solcat-skills) | 个人 Agent Skills 集合（9 个正式 + 1 个彩蛋） |
+| [💻 win7-web](https://github.com/solcat1007/win7-web) | 纯 HTML / CSS / JS 的 Windows 7 网页仿真桌面（Playwright 自动化冒烟门禁） |
+| [🌍 polyglot-tools](https://github.com/solcat1007/polyglot-tools) | 同一套算法工具的 Go / C / C++ / C# / Rust / Java 六语言实现与跨编译对拍 CI |
 | [🐢 haitao-puzzle](https://github.com/solcat1007/haitao-puzzle) | 海龟汤 AI Agent 主持人技能包 · 143 道带完整汤底 |
-| [💻 win7-web](https://github.com/solcat1007/win7-web) | 纯 HTML / CSS / JS 的 Windows 7 网页仿真桌面 |
+| [🎯 solcat-skills](https://github.com/solcat1007/solcat-skills) | 个人 Agent Skills 集合（9 个正式 + 1 个彩蛋） |
 | [🧰 mini-tools](https://github.com/solcat1007/mini-tools) | 29 个纯前端实用工具集 |
-| [🏯 sushixing](https://github.com/solcat1007/sushixing) | 溯世行 · 国风水墨横版跑酷（Canvas） |
+| [🏯 sushixing](https://github.com/solcat1007/sushixing) | 溯世行 · 国风水墨横版跑酷（Canvas，18 个历史时代关卡） |
 | [🎲 game-minimal](https://github.com/solcat1007/game-minimal) | 极简禅意 · 6 款白底黑线单文件小游戏 |
 
 ## 🧠 专家系统矩阵
 
-所有 `*-expert` 项目共用同一套 SOLCAT 推理内核（正向链 / 反向链 / MYCIN CF / 冲突消解 / 解释追踪），规则 CF 落在 0.6–0.99；规则数按各仓库 `kb.json` 实时核对（2026-12-11）：
+所有 `*-expert` 项目共用同一套 SOLCAT 推理内核（正向链 / 反向链 / MYCIN CF / 冲突消解 / 解释追踪），规则 CF 落在 0.6–0.99；规则数按各仓库 `kb.json` 实时核对：
 
 | 项目 | 领域 | 规则数 | 项目 | 领域 | 规则数 |
 | :--- | :--- | :---: | :--- | :--- | :---: |
@@ -68,7 +77,7 @@ Three.js 3D 中国文旅地图、国风水墨横版跑酷（18 个历史时代�
 | [pet-expert](https://github.com/solcat1007/pet-expert) | 🐾 猫狗健康问诊 | 26 | [psychology-expert](https://github.com/solcat1007/psychology-expert) | 🧘 心理调适 | 27 |
 | [plant-expert](https://github.com/solcat1007/plant-expert) | 🌱 植物病虫害诊断 | 26 | [photo-expert](https://github.com/solcat1007/photo-expert) | 📷 摄影参数诊断 | 22 |
 | [car-expert](https://github.com/solcat1007/car-expert) | 🚗 汽车故障诊断 | 32 | [music-expert](https://github.com/solcat1007/music-expert) | 🎼 音乐学习诊断 | 21 |
-| [chef-expert](https://github.com/solcat1007/chef-expert) | 🍳 菜谱搭配 | 28 | [astronomy-expert](https://github.com/solcat1007/astronomy-expert) | 🔭 天文观测诊断 | 21 |
+| [chef-expert](https://github.com/solcat1007/chef-expert) | 🍳 菜谱搭配 | 28 | [astronomy-expert](https://github.com/solcat1007/astronomy-expert) | 🔭 天文观测诊断 | 26 |
 | [career-expert](https://github.com/solcat1007/career-expert) | 💼 IT 职业规划 | 27 | [weather-expert](https://github.com/solcat1007/weather-expert) | 🌦 天气现象研判 | 21 |
 | [sec-expert](https://github.com/solcat1007/sec-expert) | 🔒 网络安全事件研判 | 25 | [chess-expert](https://github.com/solcat1007/chess-expert) | ♟ 国际象棋局面诊断 | 28 |
 | [logic-puzzle-expert](https://github.com/solcat1007/logic-puzzle-expert) | 🧩 逻辑推理谜题 | 21 | [language-expert](https://github.com/solcat1007/language-expert) | 🈶 外语学习诊断 | 21 |
@@ -88,13 +97,15 @@ Three.js 3D 中国文旅地图、国风水墨横版跑酷（18 个历史时代�
 
 ## 🔗 在线预览
 
-- 💻 [Windows 7 网页仿真桌面](https://solcat1007.github.io/win7-web/) · 12 个可交互应用
-- 🗺️ [晴途 v2 · 3D 中国文旅地图](https://solcat1007.github.io/qingtu-travel-v2/) · Vue 3 + Three.js
-- 🏭 [专家系统可视化工作台](https://solcat1007.github.io/expert-studio/)
+- 🧭 **[SOLCAT 推理工坊与开源作品总门户](https://solcat1007.github.io/)** · 实时 MYCIN 演算台 + 65+ 项目页内预览
+- 🗺️ [晴途 v3 · 3D 中国文旅与全国交通地图](https://solcat1007.github.io/qingtu-travel-v2/) · Vue 3 + Three.js
+- 🏭 [Expert Studio 专家系统可视化工作台](https://solcat1007.github.io/expert-studio/)
+- 🔍 [KB Audit 知识库静态一致性在线审计台](https://solcat1007.github.io/solcat-kb-audit/)
+- 💻 [Windows 7 网页仿真桌面](https://solcat1007.github.io/win7-web/) · 10+ 可交互应用
 - 🧰 [mini-tools 纯前端工具集](https://solcat1007.github.io/mini-tools/)
 - 🏯 [溯世行 · 国风水墨跑酷](https://solcat1007.github.io/sushixing/)
 - 🎲 [极简禅意小游戏](https://solcat1007.github.io/game-minimal/)
-- 🧠 所有 *-expert 专家系统均可在线体验：https://solcat1007.github.io/<仓库名>/
+- 🧠 所有 `*-expert` 专家系统均可在线体验：`https://solcat1007.github.io/<仓库名>/`
 
 ## 📊 GitHub Stats
 
@@ -110,5 +121,5 @@ Three.js 3D 中国文旅地图、国风水墨横版跑酷（18 个历史时代�
 ---
 
 <p align="center">
-  所有仓库均带 README 与开源协议；纯前端项目均已部署 GitHub Pages，点击仓库右侧 Website 即可在线体验。
+  所有仓库均带 README 与开源协议；纯前端项目均已部署 GitHub Pages，点击仓库右侧 Website 或访问 <a href="https://solcat1007.github.io/">solcat1007.github.io</a> 即可在线体验。
 </p>
