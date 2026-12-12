@@ -91,20 +91,26 @@ Three.js 3D 中国文旅地图、国风水墨横版跑酷（18 个历史时代�
 
 - 🎵 [G.E.M. 邓紫棋音乐档案馆](https://solcat1007.github.io/gem-music-archive/) · 30 首代表作 · 滚动歌词 · MV 背景
 - 💻 [Windows 7 网页仿真桌面](https://solcat1007.github.io/win7-web/) · 12 个可交互应用
+- 🗺️ [晴途 v2 · 3D 中国文旅地图](https://solcat1007.github.io/qingtu-travel-v2/) · Vue 3 + Three.js
+- 🏭 [专家系统可视化工作台](https://solcat1007.github.io/expert-studio/)
+- 🧰 [mini-tools 纯前端工具集](https://solcat1007.github.io/mini-tools/)
+- 🏯 [溯世行 · 国风水墨跑酷](https://solcat1007.github.io/sushixing/)
+- 🎲 [极简禅意小游戏](https://solcat1007.github.io/game-minimal/)
+- 🧠 所有 *-expert 专家系统均可在线体验：https://solcat1007.github.io/<仓库名>/
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=solcat1007&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=solcat1007&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=solcat1007&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=solcat1007&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=solcat1007&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
 <p align="center">
-  所有仓库均带 README；纯前端项目可直接部署 GitHub Pages。
+  所有仓库均带 README 与开源协议；纯前端项目均已部署 GitHub Pages，点击仓库右侧 Website 即可在线体验。
 </p>
