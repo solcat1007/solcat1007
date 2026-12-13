@@ -37,7 +37,7 @@
 ### 1. 🧠 专家系统工程体系
 自研 SOLCAT 推理内核，完整实现产生式规则系统的核心能力：正向链 / 反向链推理、MYCIN 确定度因子（CF）合成、优先级冲突消解、解释追踪、知识库序列化。目前已形成完整三层体系：
 - **内核层**：Python 推理内核 `expert-system`（支持 `pip install` 与 CLI Shell）与浏览器端同源 `engine.js`
-- **工具链层**：可视化规则 IDE `expert-studio` + 产生式知识库静态一致性审计器 `solcat-kb-audit` + Charles Forgy Rete 模式匹配编译实验室 `solcat-rete-viz` + 布尔可满足性实验室 `solcat-sat-lab` + 零依赖符号推理 MCP 服务端 `solcat-expert-mcp`
+- **工具链与形式化实验层**：可视化规则 IDE `expert-studio` + 知识库静态审计器 `solcat-kb-audit` + Rete 模式匹配编译台 `solcat-rete-viz` + 贝叶斯与 Pearl `do()` 因果推理台 `solcat-bayes-net` + Petri 网并发死锁验证器 `solcat-petri-lab` + 正则 Hopcroft 最简自动机与等价证明台 `solcat-automata-studio` + 有限域约束满足工坊 `solcat-csp-vis` + 布尔可满足性实验室 `solcat-sat-lab` + 符号推理 MCP 服务端 `solcat-expert-mcp`
 - **应用层**：**34+1 个领域专家系统**（AI 提示词工程、医疗问诊、急救演练、DevOps 排障、汽车故障、国际象棋、水族生态、护肤诊断等），配备 3,600 条由规则派生的案例资料库
 
 ### 2. 🤖 AI Agent Skills
@@ -53,10 +53,14 @@ Three.js 3D 中国文旅与全国交通地图（晴途 v3）、国风水墨横�
 
 | 项目 | 一句话 |
 | :--- | :--- |
-| [🧭 solcat1007.github.io](https://github.com/solcat1007/solcat1007.github.io) | SOLCAT 推理工坊总门户 · 首屏实时 MYCIN 演算台 + 70 个开源仓库检索与页内预览 |
+| [🧭 solcat1007.github.io](https://github.com/solcat1007/solcat1007.github.io) | SOLCAT 推理工坊总门户 · 首屏实时 MYCIN 演算台 + 74 个开源仓库检索与页内预览 |
 | [🗺️ qingtu-travel-v2](https://github.com/solcat1007/qingtu-travel-v2) | 晴途 v3 · 3D 中国文旅与全国交通地图（Vue 3 + Vite + Three.js，396 景区 + 24 城地铁） |
 | [🏭 expert-studio](https://github.com/solcat1007/expert-studio) | 专家系统可视化工作台 IDE：图形化编辑规则、实时推理沙盒、CLI 工具链 |
 | [🔌 solcat-expert-mcp](https://github.com/solcat1007/solcat-expert-mcp) | 专家系统零依赖 MCP Server：让 Claude Code / AI Agent 调用确定性推理与知识库静态审计 |
+| [🧬 solcat-bayes-net](https://github.com/solcat1007/solcat-bayes-net) | 贝叶斯信念网与 Pearl `do()` 因果推理实验室：变量消元、图手术干预对比与 Bayes-Ball 探针 |
+| [⚙️ solcat-petri-lab](https://github.com/solcat1007/solcat-petri-lab) | Petri 网并发建模与死锁可达性验证台：BFS 可达标识图搜索、最短死锁反例重放与 P-不变量校验 |
+| [🔤 solcat-automata-studio](https://github.com/solcat1007/solcat-automata-studio) | 正则编译器与 Hopcroft 最简自动机工作台：Thompson NFA → 子集 DFA → 乘积自动机等价性反例证明 |
+| [🟩 solcat-csp-vis](https://github.com/solcat1007/solcat-csp-vis) | 有限域约束满足 (CSP) AC-3 弧相容与 MRV+MAC 求解工坊：数独候选微格剪枝与启发式对拍 |
 | [🕸️ solcat-rete-viz](https://github.com/solcat1007/solcat-rete-viz) | Charles Forgy Rete 模式匹配编译实验室：Alpha/Beta 前缀共享、增量断言撤回与四列 SVG 记忆网 |
 | [🧩 solcat-sat-lab](https://github.com/solcat1007/solcat-sat-lab) | 布尔可满足性 (DPLL) 与约束归约实验室：单元传播、N 皇后/图着色 CNF 编译与逐步调试台 |
 | [🔍 solcat-kb-audit](https://github.com/solcat1007/solcat-kb-audit) | 产生式知识库静态一致性审计器：循环依赖环检测、矛盾死规则识别、DAG 拓扑图 |
@@ -100,9 +104,13 @@ Three.js 3D 中国文旅与全国交通地图（晴途 v3）、国风水墨横�
 
 ## 🔗 在线预览
 
-- 🧭 **[SOLCAT 推理工坊与开源作品总门户](https://solcat1007.github.io/)** · 实时 MYCIN 演算台 + 70 个项目页内预览
+- 🧭 **[SOLCAT 推理工坊与开源作品总门户](https://solcat1007.github.io/)** · 实时 MYCIN 演算台 + 74 个项目页内预览
 - 🗺️ [晴途 v3 · 3D 中国文旅与全国交通地图](https://solcat1007.github.io/qingtu-travel-v2/) · Vue 3 + Three.js
 - 💡 [计算机科学 100 个开放问题在线档案与演示台](https://solcat1007.github.io/open-problems-in-cs/) · 100 篇档案 + 6 个交互演示
+- 🧬 [Bayes Net 贝叶斯信念网与 Pearl do() 因果推理实验室](https://solcat1007.github.io/solcat-bayes-net/) · 变量消元与辛普森悖论消解
+- ⚙️ [Petri Lab 并发系统建模与死锁可达性验证台](https://solcat1007.github.io/solcat-petri-lab/) · 最短死锁反例一键重放
+- 🔤 [Automata Studio 正则编译器与 Hopcroft 最简自动机工作台](https://solcat1007.github.io/solcat-automata-studio/) · 正则等价性与最短反例证明
+- 🟩 [CSP Vis 约束满足 AC-3 弧相容与 MRV 回溯工坊](https://solcat1007.github.io/solcat-csp-vis/) · 数独候选微格实时剪枝
 - 🕸️ [Rete Viz 模式匹配与增量推理编译实验室](https://solcat1007.github.io/solcat-rete-viz/) · Alpha/Beta 节点共享与增量撤回
 - 🧩 [SAT Lab 布尔可满足性 (DPLL) 逐步调试实验室](https://solcat1007.github.io/solcat-sat-lab/) · N 皇后 / 图着色 / 鸽巢证伪
 - 🏭 [Expert Studio 专家系统可视化工作台](https://solcat1007.github.io/expert-studio/)
