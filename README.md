@@ -37,7 +37,7 @@
 ### 1. 🧠 专家系统工程体系
 自研 SOLCAT 推理内核，完整实现产生式规则系统的核心能力：正向链 / 反向链推理、MYCIN 确定度因子（CF）合成、优先级冲突消解、解释追踪、知识库序列化。目前已形成完整三层体系：
 - **内核层**：Python 推理内核 `expert-system`（支持 `pip install` 与 CLI Shell）与浏览器端同源 `engine.js`
-- **工具链层**：可视化规则 IDE `expert-studio` + 产生式知识库静态一致性审计器 `solcat-kb-audit`（环路检测 / 矛盾死规则识别 / DAG 可视化）
+- **工具链层**：可视化规则 IDE `expert-studio` + 产生式知识库静态一致性审计器 `solcat-kb-audit` + 零依赖符号推理 MCP 服务端 `solcat-expert-mcp` + 布尔可满足性实验室 `solcat-sat-lab`
 - **应用层**：**33+1 个领域专家系统**（医疗问诊、急救演练、DevOps 排障、汽车故障、国际象棋、水族生态、护肤诊断等），配备 3,600 条由规则派生的案例资料库
 
 ### 2. 🤖 AI Agent Skills
@@ -53,12 +53,14 @@ Three.js 3D 中国文旅与全国交通地图（晴途 v3）、国风水墨横�
 
 | 项目 | 一句话 |
 | :--- | :--- |
-| [🧭 solcat1007.github.io](https://github.com/solcat1007/solcat1007.github.io) | SOLCAT 推理工坊总门户 · 首屏实时 MYCIN 演算台 + 65+ 开源仓库检索与页内预览 |
+| [🧭 solcat1007.github.io](https://github.com/solcat1007/solcat1007.github.io) | SOLCAT 推理工坊总门户 · 首屏实时 MYCIN 演算台 + 67 个开源仓库检索与页内预览 |
 | [🗺️ qingtu-travel-v2](https://github.com/solcat1007/qingtu-travel-v2) | 晴途 v3 · 3D 中国文旅与全国交通地图（Vue 3 + Vite + Three.js，396 景区 + 24 城地铁） |
 | [🏭 expert-studio](https://github.com/solcat1007/expert-studio) | 专家系统可视化工作台 IDE：图形化编辑规则、实时推理沙盒、CLI 工具链 |
+| [🔌 solcat-expert-mcp](https://github.com/solcat1007/solcat-expert-mcp) | 专家系统零依赖 MCP Server：让 Claude Code / AI Agent 调用确定性推理与知识库静态审计 |
+| [🧩 solcat-sat-lab](https://github.com/solcat1007/solcat-sat-lab) | 布尔可满足性 (DPLL) 与约束归约实验室：单元传播、N 皇后/图着色 CNF 编译与逐步调试台 |
 | [🔍 solcat-kb-audit](https://github.com/solcat1007/solcat-kb-audit) | 产生式知识库静态一致性审计器：循环依赖环检测、矛盾死规则识别、DAG 拓扑图 |
 | [⚙️ expert-system](https://github.com/solcat1007/expert-system) | SOLCAT 专家系统推理内核（Python 零依赖包，正向/反向链 + MYCIN CF） |
-| [💡 open-problems-in-cs](https://github.com/solcat1007/open-problems-in-cs) | 计算机科学 100 个开放问题的结构化研究档案库 |
+| [💡 open-problems-in-cs](https://github.com/solcat1007/open-problems-in-cs) | 计算机科学 100 个开放问题结构化档案库（附在线档案阅读器、6 个交互演示与 8 个复现实验） |
 | [💻 win7-web](https://github.com/solcat1007/win7-web) | 纯 HTML / CSS / JS 的 Windows 7 网页仿真桌面（Playwright 自动化冒烟门禁） |
 | [🌍 polyglot-tools](https://github.com/solcat1007/polyglot-tools) | 同一套算法工具的 Go / C / C++ / C# / Rust / Java 六语言实现与跨编译对拍 CI |
 | [🐢 haitao-puzzle](https://github.com/solcat1007/haitao-puzzle) | 海龟汤 AI Agent 主持人技能包 · 143 道带完整汤底 |
@@ -97,8 +99,10 @@ Three.js 3D 中国文旅与全国交通地图（晴途 v3）、国风水墨横�
 
 ## 🔗 在线预览
 
-- 🧭 **[SOLCAT 推理工坊与开源作品总门户](https://solcat1007.github.io/)** · 实时 MYCIN 演算台 + 65+ 项目页内预览
+- 🧭 **[SOLCAT 推理工坊与开源作品总门户](https://solcat1007.github.io/)** · 实时 MYCIN 演算台 + 67 个项目页内预览
 - 🗺️ [晴途 v3 · 3D 中国文旅与全国交通地图](https://solcat1007.github.io/qingtu-travel-v2/) · Vue 3 + Three.js
+- 💡 [计算机科学 100 个开放问题在线档案与演示台](https://solcat1007.github.io/open-problems-in-cs/) · 100 篇档案 + 6 个交互演示
+- 🧩 [SAT Lab 布尔可满足性 (DPLL) 逐步调试实验室](https://solcat1007.github.io/solcat-sat-lab/) · N 皇后 / 图着色 / 鸽巢证伪
 - 🏭 [Expert Studio 专家系统可视化工作台](https://solcat1007.github.io/expert-studio/)
 - 🔍 [KB Audit 知识库静态一致性在线审计台](https://solcat1007.github.io/solcat-kb-audit/)
 - 💻 [Windows 7 网页仿真桌面](https://solcat1007.github.io/win7-web/) · 10+ 可交互应用
