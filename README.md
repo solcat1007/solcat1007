@@ -11,7 +11,7 @@
 
 ## 关于我
 
-专注 **专家系统与规则引擎**、**AI Agent 工具**、**纯前端零依赖应用** 的开发者。习惯把复杂逻辑做成点开就能用的东西，喜欢在每个项目里藏一个 ASCII 署名彩蛋。
+专注 **专家系统与规则引擎**、**形式化推理实验室**、**AI Agent 工具**、**纯前端零依赖应用** 的开发者。习惯把复杂逻辑做成点开就能用的东西，喜欢在每个项目里藏一个 ASCII 署名彩蛋。
 
 - 🧭 **个人开源作品总门户与实时 MYCIN 推理演算台**：**[https://solcat1007.github.io/](https://solcat1007.github.io/)**
 
@@ -30,96 +30,98 @@
   <img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" />
 </p>
 
-**领域专长**：专家系统 · 产生式规则 · MYCIN 确信度因子 · 知识库静态验证 · 正向 / 反向链推理 · AI Agent Skills
+**领域专长**：专家系统 · 产生式规则 · MYCIN 确信度因子 · 贝叶斯因果推理 · Petri 网形式化验证 · 正则自动机 · 约束求解 · AI Agent Skills
 
-## 🚀 我在做什么
+## 🚀 账号工程体系（2026 大归类结构）
+
+为保持账号结构清晰、消除多仓冗余，独立微项目与领域子系统已收敛至三大核心母版矩阵仓库，全部公开项目均配备 `README`、开源协议与自动化 CI 门禁：
 
 ### 1. 🧠 专家系统工程体系
 自研 SOLCAT 推理内核，完整实现产生式规则系统的核心能力：正向链 / 反向链推理、MYCIN 确定度因子（CF）合成、优先级冲突消解、解释追踪、知识库序列化。目前已形成完整三层体系：
-- **内核层**：Python 推理内核 `expert-system`（支持 `pip install` 与 CLI Shell）与浏览器端同源 `engine.js`
-- **工具链与形式化实验层**：可视化规则 IDE `expert-studio` + 知识库静态审计器 `solcat-kb-audit` + Rete 模式匹配编译台 `solcat-rete-viz` + 贝叶斯与 Pearl `do()` 因果推理台 `solcat-bayes-net` + Petri 网并发死锁验证器 `solcat-petri-lab` + 正则 Hopcroft 最简自动机与等价证明台 `solcat-automata-studio` + 有限域约束满足工坊 `solcat-csp-vis` + 布尔可满足性实验室 `solcat-sat-lab` + 符号推理 MCP 服务端 `solcat-expert-mcp`
-- **应用层**：**34+1 个领域专家系统**（AI 提示词工程、医疗问诊、急救演练、DevOps 排障、汽车故障、国际象棋、水族生态、护肤诊断等），配备 3,600 条由规则派生的案例资料库
+- **内核层**：Python 推理内核 [`expert-system`](https://github.com/solcat1007/expert-system)（支持 `pip install` 与 CLI Shell）与矩阵统一 `engine.js`
+- **工作台 IDE**：浏览器端可视化规则编辑器与推理沙盒 [`expert-studio`](https://github.com/solcat1007/expert-studio) + 规则驱动抽奖 [`expert-lottery`](https://github.com/solcat1007/expert-lottery)
+- **母版矩阵**：[`solcat-expert-matrix`](https://github.com/solcat1007/solcat-expert-matrix) 唯一权威仓库收拢 **40 个领域专家系统**、**1,003 条产生式规则** 与 **182,400 条衍生案例资料库**（6 个重点领域已扩充至 10,000 条）
 
-### 2. 🤖 AI Agent Skills
-面向 Claude Code / WorkBuddy 等 Agent CLI 的技能包，包含 143 题的海龟汤（水平思考谜题）主持人，以及摄影后期、设计成长等场景化方法论。
+### 2. 🧪 形式化推理与约束求解实验室（[`solcat-labs`](https://github.com/solcat1007/solcat-labs)）
+将 8 个零第三方依赖的计算机科学形式化引擎收敛于 [`solcat-labs`](https://github.com/solcat1007/solcat-labs)，统一由根目录 `run_all_tests.py` 跨 Python 3.10–3.12 回归测试：
+- [`solcat-bayes-net`](https://github.com/solcat1007/solcat-labs/tree/main/labs/solcat-bayes-net) — 贝叶斯信念网、变量消元、Pearl `do()` 图手术干预与 Bayes-Ball 条件独立性探针
+- [`solcat-petri-lab`](https://github.com/solcat1007/solcat-labs/tree/main/labs/solcat-petri-lab) — Petri 网并发建模、BFS 可达标识图搜索、最短死锁反例与线性 P-不变量审计
+- [`solcat-automata-studio`](https://github.com/solcat1007/solcat-labs/tree/main/labs/solcat-automata-studio) — 递归下降正则编译、Thompson NFA、子集 DFA、Hopcroft 最小化与乘积自动机等价性证明
+- [`solcat-csp-vis`](https://github.com/solcat1007/solcat-labs/tree/main/labs/solcat-csp-vis) — 有限域约束满足 Mackworth AC-3 弧相容传播与 MRV+LCV+MAC 求解器
+- [`solcat-rete-viz`](https://github.com/solcat1007/solcat-labs/tree/main/labs/solcat-rete-viz) — Charles Forgy Rete 模式匹配网络编译与增量事实断言/撤回
+- [`solcat-sat-lab`](https://github.com/solcat1007/solcat-labs/tree/main/labs/solcat-sat-lab) — 零依赖 DPLL 布尔可满足性（单元传播 + 纯文字消除 + N 皇后/图着色归约）
+- [`solcat-kb-audit`](https://github.com/solcat1007/solcat-labs/tree/main/labs/solcat-kb-audit) — 产生式知识库 7 项形式化静态一致性审计器
+- [`solcat-expert-mcp`](https://github.com/solcat1007/solcat-labs/tree/main/labs/solcat-expert-mcp) — 面向 Claude Code / AI Agent 的零依赖 MCP `stdio` JSON-RPC 2.0 推理服务端
 
-### 3. 🛠️ 纯前端零依赖工具与多语言对拍
-单文件 HTML / PWA，零构建、零依赖、离线可用（计算器、密码生成器、单位换算、番茄钟、便签本、像素画板、打字测速等 30 余个）；另有 Go / C / C++ / C# / Rust / Java 六语言同构实现与自动化对拍项目 `polyglot-tools`。
+### 3. 🛠️ 纯前端零依赖工具、Agent Skills 与多语言对拍
+- [`mini-tools`](https://github.com/solcat1007/mini-tools)：收纳 **29 个开发效率工具 + 14 个独立单页工具与小游戏（`miniapps/`）**，全站 43 款应用支持 PWA 离线使用
+- [`haitao-puzzle`](https://github.com/solcat1007/haitao-puzzle) & [`solcat-skills`](https://github.com/solcat1007/solcat-skills)：143 题海龟汤主持人与 9+1 场景化 Agent 技能包
+- [`polyglot-tools`](https://github.com/solcat1007/polyglot-tools)：Go / C99 / C++17 / C# (.NET 8) / Rust / Java 六语言同构实现与字节级对拍 CI
 
-### 4. 🎮 Web 3D 与游戏
-Three.js 3D 中国文旅与全国交通地图（晴途 v3）、国风水墨横版跑酷（18 个历史时代关卡）、Windows 7 网页仿真桌面、极简禅意小游戏合集。
+### 4. 🎮 Web 3D、桌面仿真与实用 Python CLI
+- [`qingtu-travel-v2`](https://github.com/solcat1007/qingtu-travel-v2)（晴途 v3 · 3D 中国文旅与全国交通地图）、[`win7-web`](https://github.com/solcat1007/win7-web)、[`open-problems-in-cs`](https://github.com/solcat1007/open-problems-in-cs)、[`sushixing`](https://github.com/solcat1007/sushixing)、[`game-minimal`](https://github.com/solcat1007/game-minimal)
+- Python 工具：[`pr-trim`](https://github.com/solcat1007/pr-trim) · [`subtitle-converter`](https://github.com/solcat1007/subtitle-converter) · [`video-inspector`](https://github.com/solcat1007/video-inspector) · [`lottery-site`](https://github.com/solcat1007/lottery-site) · [`wechat-bot`](https://github.com/solcat1007/wechat-bot)
 
-## ⭐ 代表项目
+## ⭐ 核心公开仓库总览
 
-| 项目 | 一句话 |
+| 仓库 | 定位与技术亮点 |
 | :--- | :--- |
-| [🧭 solcat1007.github.io](https://github.com/solcat1007/solcat1007.github.io) | SOLCAT 推理工坊总门户 · 首屏实时 MYCIN 演算台 + 74 个开源仓库检索与页内预览 |
+| [🧭 solcat1007.github.io](https://github.com/solcat1007/solcat1007.github.io) | 个人开源门户 · 首屏实时 MYCIN 演算台 + 82 项工程模块检索与页内沙盒预览 |
+| [🧠 solcat-expert-matrix](https://github.com/solcat1007/solcat-expert-matrix) | 40 个领域产生式专家系统唯一权威母版（1,003 条规则 · 182,400 条案例 · 全量 CI 验收） |
+| [🧪 solcat-labs](https://github.com/solcat1007/solcat-labs) | 8 大零依赖计算机科学推理与形式化验证引擎合集（贝叶斯/Petri/自动机/CSP/Rete/DPLL/审计/MCP） |
 | [🗺️ qingtu-travel-v2](https://github.com/solcat1007/qingtu-travel-v2) | 晴途 v3 · 3D 中国文旅与全国交通地图（Vue 3 + Vite + Three.js，396 景区 + 24 城地铁） |
 | [🏭 expert-studio](https://github.com/solcat1007/expert-studio) | 专家系统可视化工作台 IDE：图形化编辑规则、实时推理沙盒、CLI 工具链 |
-| [🔌 solcat-expert-mcp](https://github.com/solcat1007/solcat-expert-mcp) | 专家系统零依赖 MCP Server：让 Claude Code / AI Agent 调用确定性推理与知识库静态审计 |
-| [🧬 solcat-bayes-net](https://github.com/solcat1007/solcat-bayes-net) | 贝叶斯信念网与 Pearl `do()` 因果推理实验室：变量消元、图手术干预对比与 Bayes-Ball 探针 |
-| [⚙️ solcat-petri-lab](https://github.com/solcat1007/solcat-petri-lab) | Petri 网并发建模与死锁可达性验证台：BFS 可达标识图搜索、最短死锁反例重放与 P-不变量校验 |
-| [🔤 solcat-automata-studio](https://github.com/solcat1007/solcat-automata-studio) | 正则编译器与 Hopcroft 最简自动机工作台：Thompson NFA → 子集 DFA → 乘积自动机等价性反例证明 |
-| [🟩 solcat-csp-vis](https://github.com/solcat1007/solcat-csp-vis) | 有限域约束满足 (CSP) AC-3 弧相容与 MRV+MAC 求解工坊：数独候选微格剪枝与启发式对拍 |
-| [🕸️ solcat-rete-viz](https://github.com/solcat1007/solcat-rete-viz) | Charles Forgy Rete 模式匹配编译实验室：Alpha/Beta 前缀共享、增量断言撤回与四列 SVG 记忆网 |
-| [🧩 solcat-sat-lab](https://github.com/solcat1007/solcat-sat-lab) | 布尔可满足性 (DPLL) 与约束归约实验室：单元传播、N 皇后/图着色 CNF 编译与逐步调试台 |
-| [🔍 solcat-kb-audit](https://github.com/solcat1007/solcat-kb-audit) | 产生式知识库静态一致性审计器：循环依赖环检测、矛盾死规则识别、DAG 拓扑图 |
 | [⚙️ expert-system](https://github.com/solcat1007/expert-system) | SOLCAT 专家系统推理内核（Python 零依赖包，正向/反向链 + MYCIN CF） |
-| [💡 open-problems-in-cs](https://github.com/solcat1007/open-problems-in-cs) | 计算机科学 100 个开放问题结构化档案库（附在线档案阅读器、6 个交互演示与 8 个复现实验） |
+| [💡 open-problems-in-cs](https://github.com/solcat1007/open-problems-in-cs) | 计算机科学 100 个开放问题结构化档案库（在线检索台 + 6 交互演示 + 8 复现实验） |
 | [💻 win7-web](https://github.com/solcat1007/win7-web) | 纯 HTML / CSS / JS 的 Windows 7 网页仿真桌面（Playwright 自动化冒烟门禁） |
+| [🧰 mini-tools](https://github.com/solcat1007/mini-tools) | 43 合 1 纯前端工具与小游戏合集（29 开发工具 + 14 独立 PWA 应用，全站离线可用） |
 | [🌍 polyglot-tools](https://github.com/solcat1007/polyglot-tools) | 同一套算法工具的 Go / C / C++ / C# / Rust / Java 六语言实现与跨编译对拍 CI |
 | [🐢 haitao-puzzle](https://github.com/solcat1007/haitao-puzzle) | 海龟汤 AI Agent 主持人技能包 · 143 道带完整汤底 |
 | [🎯 solcat-skills](https://github.com/solcat1007/solcat-skills) | 个人 Agent Skills 集合（9 个正式 + 1 个彩蛋） |
-| [🧰 mini-tools](https://github.com/solcat1007/mini-tools) | 29 个纯前端实用工具集 |
 | [🏯 sushixing](https://github.com/solcat1007/sushixing) | 溯世行 · 国风水墨横版跑酷（Canvas，18 个历史时代关卡） |
 | [🎲 game-minimal](https://github.com/solcat1007/game-minimal) | 极简禅意 · 6 款白底黑线单文件小游戏 |
+| [🎰 expert-lottery](https://github.com/solcat1007/expert-lottery) | 规则驱动抽奖应用（15 条可审计产生式规则） |
 
-## 🧠 专家系统矩阵
+## 🧠 专家系统矩阵（[`solcat-expert-matrix`](https://github.com/solcat1007/solcat-expert-matrix) · 40 领域）
 
-所有 `*-expert` 项目共用同一套 SOLCAT 推理内核（正向链 / 反向链 / MYCIN CF / 冲突消解 / 解释追踪），规则 CF 落在 0.6–0.99；规则数按各仓库 `kb.json` 实时核对：
+所有专家目录共用同一套 SOLCAT 推理内核（正向链 / 反向链 / MYCIN CF / 优先级消解 / 解释追踪），规则数与案例数与 `matrix.json` 实时同步：
 
-| 项目 | 领域 | 规则数 | 项目 | 领域 | 规则数 |
-| :--- | :--- | :---: | :--- | :--- | :---: |
-| [med-expert](https://github.com/solcat1007/med-expert) | 🏥 常见症状问诊 | 26 | [emergency-expert](https://github.com/solcat1007/emergency-expert) | 🚑 急救处置指导 | 29 |
-| [pet-expert](https://github.com/solcat1007/pet-expert) | 🐾 猫狗健康问诊 | 26 | [psychology-expert](https://github.com/solcat1007/psychology-expert) | 🧘 心理调适 | 27 |
-| [plant-expert](https://github.com/solcat1007/plant-expert) | 🌱 植物病虫害诊断 | 26 | [photo-expert](https://github.com/solcat1007/photo-expert) | 📷 摄影参数诊断 | 22 |
-| [car-expert](https://github.com/solcat1007/car-expert) | 🚗 汽车故障诊断 | 32 | [music-expert](https://github.com/solcat1007/music-expert) | 🎼 音乐学习诊断 | 21 |
-| [chef-expert](https://github.com/solcat1007/chef-expert) | 🍳 菜谱搭配 | 28 | [astronomy-expert](https://github.com/solcat1007/astronomy-expert) | 🔭 天文观测诊断 | 26 |
-| [career-expert](https://github.com/solcat1007/career-expert) | 💼 IT 职业规划 | 27 | [weather-expert](https://github.com/solcat1007/weather-expert) | 🌦 天气现象研判 | 21 |
-| [sec-expert](https://github.com/solcat1007/sec-expert) | 🔒 网络安全事件研判 | 25 | [chess-expert](https://github.com/solcat1007/chess-expert) | ♟ 国际象棋局面诊断 | 28 |
-| [logic-puzzle-expert](https://github.com/solcat1007/logic-puzzle-expert) | 🧩 逻辑推理谜题 | 21 | [language-expert](https://github.com/solcat1007/language-expert) | 🈶 外语学习诊断 | 21 |
-| [legal-expert](https://github.com/solcat1007/legal-expert) | ⚖️ 法律咨询 | 29 | [coffee-expert](https://github.com/solcat1007/coffee-expert) | ☕ 咖啡冲煮诊断 | 26 |
-| [financial-expert](https://github.com/solcat1007/financial-expert) | 💰 个人理财规划 | 28 | [tea-expert](https://github.com/solcat1007/tea-expert) | 🍵 茶叶冲泡诊断 | 21 |
-| [fitness-expert](https://github.com/solcat1007/fitness-expert) | 🏃 健身训练 | 28 | [nutrition-expert](https://github.com/solcat1007/nutrition-expert) | 🥗 营养膳食诊断 | 21 |
-| [dba-expert](https://github.com/solcat1007/dba-expert) | 🗄 数据库故障诊断 | 26 | [aquarium-expert](https://github.com/solcat1007/aquarium-expert) | 🐠 水族箱生态诊断 | 22 |
-| [network-expert](https://github.com/solcat1007/network-expert) | 🌐 网络故障诊断 | 26 | [study-expert](https://github.com/solcat1007/study-expert) | 📚 学习方法诊断 | 27 |
-| [devops-expert](https://github.com/solcat1007/devops-expert) | 🛠 DevOps 故障排查 | 26 | [fishing-expert](https://github.com/solcat1007/fishing-expert) | 🎣 钓鱼鱼情研判 | 22 |
-| [baking-expert](https://github.com/solcat1007/baking-expert) | 🧁 烘焙翻车诊断 | 22 | [camping-expert](https://github.com/solcat1007/camping-expert) | 🏕 露营装备与故障研判 | 22 |
-| [wine-expert](https://github.com/solcat1007/wine-expert) | 🍷 葡萄酒品鉴与侍酒诊断 | 22 | [cocktail-expert](https://github.com/solcat1007/cocktail-expert) | 🍸 鸡尾酒调制与配方诊断 | 22 |
-| [skincare-expert](https://github.com/solcat1007/skincare-expert) | 🧴 护肤与皮肤问题诊断 | 22 | [prompt-expert](https://github.com/solcat1007/prompt-expert) | 🧠 AI 提示词工程诊断 | 22 |
-
-另有 [expert-lottery](https://github.com/solcat1007/expert-lottery)（🎰 规则驱动抽奖，15 条规则）作为内核的趣味应用。
+| 模块 | 领域 | 规则 | 案例 | 模块 | 领域 | 规则 | 案例 |
+| :--- | :--- | :---: | :---: | :--- | :--- | :---: | :---: |
+| [aquarium-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/aquarium) | 🐠 水族箱生态诊断专家系统 | 22 | 3,600 | [astronomy-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/astronomy) | 🔭 天文观测诊断专家系统 | 26 | 3,600 |
+| [baking-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/baking) | 🧁 烘焙翻车诊断专家系统 | 22 | 3,600 | [beer-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/beer) | 🍺 精酿啤酒品鉴诊断专家系统 | 22 | 10,000 |
+| [bicycle-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/bicycle) | 🚲 自行车故障诊断与养护专家系统 | 23 | 10,000 | [camping-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/camping) | 🏕️ 露营装备与故障研判专家系统 | 22 | 3,600 |
+| [car-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/car) | 🚗 汽车故障诊断专家系统 | 32 | 3,600 | [career-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/career) | 💼 IT 职业规划专家系统 | 27 | 3,600 |
+| [chef-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/chef) | 🍳 智能菜谱搭配专家系统 | 28 | 3,600 | [chess-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/chess) | ♟️ 国际象棋局面诊断专家系统 | 28 | 3,600 |
+| [cocktail-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/cocktail) | 🍸 鸡尾酒调制与配方诊断专家系统 | 22 | 3,600 | [coffee-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/coffee) | ☕ 咖啡冲煮诊断专家系统 | 26 | 3,600 |
+| [dba-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/dba) | 🗄️ 数据库故障诊断专家系统 | 26 | 3,600 | [devops-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/devops) | 🛠️ DevOps 故障排查专家系统 | 31 | 10,000 |
+| [emergency-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/emergency) | 🚑 急救处置指导专家系统 | 29 | 3,600 | [financial-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/financial) | 💰 个人理财规划专家系统 | 28 | 3,600 |
+| [fishing-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/fishing) | 🎣 钓鱼鱼情研判专家系统 | 22 | 3,600 | [fitness-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/fitness) | 🏃 健身训练专家系统 | 28 | 3,600 |
+| [language-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/language) | 🈶 外语学习诊断专家系统 | 21 | 3,600 | [legal-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/legal) | ⚖️ 法律咨询专家系统 | 29 | 3,600 |
+| [logic-puzzle-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/logic-puzzle) | 🧩 骑士与骗子 | 21 | 3,600 | [med-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/med) | 🏥 常见症状问诊专家系统 | 26 | 3,600 |
+| [music-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/music) | 🎼 音乐学习诊断专家系统 | 26 | 10,000 | [network-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/network) | 🌐 网络故障诊断专家系统 | 26 | 3,600 |
+| [nutrition-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/nutrition) | 🥗 营养膳食诊断专家系统 | 26 | 3,600 | [pc-build-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/pc-build) | 🖥️ 电脑装机兼容性诊断专家系统 | 22 | 3,600 |
+| [perfume-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/perfume) | 🌸 香水选香与香调诊断专家系统 | 22 | 3,600 | [pet-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/pet) | 🐾 宠物健康问诊专家系统（猫狗） | 26 | 3,600 |
+| [photo-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/photo) | 📷 摄影参数诊断专家系统 | 27 | 10,000 | [plant-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/plant) | 🌱 植物病虫害诊断专家系统 | 26 | 3,600 |
+| [prompt-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/prompt) | 🧠 AI 提示词工程诊断专家系统 | 22 | 3,600 | [psychology-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/psychology) | 🧘 心理调适专家系统 | 27 | 3,600 |
+| [sec-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/sec) | 🔒 网络安全事件研判专家系统 | 25 | 3,600 | [skincare-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/skincare) | 🧴 护肤与皮肤问题诊断专家系统 | 22 | 3,600 |
+| [sleep-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/sleep) | 🌙 睡眠质量诊断专家系统 | 22 | 10,000 | [study-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/study) | 📚 学习方法诊断专家系统 | 27 | 3,600 |
+| [tea-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/tea) | 🍵 茶叶冲泡诊断专家系统 | 26 | 3,600 | [watch-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/watch) | ⌚ 腕表选购与养护诊断专家系统 | 22 | 3,600 |
+| [weather-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/weather) | 🌦️ 天气现象研判专家系统 | 26 | 3,600 | [wine-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/wine) | 🍷 葡萄酒品鉴与侍酒诊断专家系统 | 22 | 3,600 |
 
 > 以上均为科普 / 教学演示项目，不构成医疗、维修、安全、法律、金融或职业方面的专业建议。
 
-## 🔗 在线预览
+## 🔗 在线预览（GitHub Pages 实测可用）
 
-- 🧭 **[SOLCAT 推理工坊与开源作品总门户](https://solcat1007.github.io/)** · 实时 MYCIN 演算台 + 74 个项目页内预览
+- 🧭 **[SOLCAT 推理工坊与开源作品总门户](https://solcat1007.github.io/)** · 实时 MYCIN 演算台 + 82 模块检索预览
 - 🗺️ [晴途 v3 · 3D 中国文旅与全国交通地图](https://solcat1007.github.io/qingtu-travel-v2/) · Vue 3 + Three.js
 - 💡 [计算机科学 100 个开放问题在线档案与演示台](https://solcat1007.github.io/open-problems-in-cs/) · 100 篇档案 + 6 个交互演示
-- 🧬 [Bayes Net 贝叶斯信念网与 Pearl do() 因果推理实验室](https://solcat1007.github.io/solcat-bayes-net/) · 变量消元与辛普森悖论消解
-- ⚙️ [Petri Lab 并发系统建模与死锁可达性验证台](https://solcat1007.github.io/solcat-petri-lab/) · 最短死锁反例一键重放
-- 🔤 [Automata Studio 正则编译器与 Hopcroft 最简自动机工作台](https://solcat1007.github.io/solcat-automata-studio/) · 正则等价性与最短反例证明
-- 🟩 [CSP Vis 约束满足 AC-3 弧相容与 MRV 回溯工坊](https://solcat1007.github.io/solcat-csp-vis/) · 数独候选微格实时剪枝
-- 🕸️ [Rete Viz 模式匹配与增量推理编译实验室](https://solcat1007.github.io/solcat-rete-viz/) · Alpha/Beta 节点共享与增量撤回
-- 🧩 [SAT Lab 布尔可满足性 (DPLL) 逐步调试实验室](https://solcat1007.github.io/solcat-sat-lab/) · N 皇后 / 图着色 / 鸽巢证伪
 - 🏭 [Expert Studio 专家系统可视化工作台](https://solcat1007.github.io/expert-studio/)
-- 🔍 [KB Audit 知识库静态一致性在线审计台](https://solcat1007.github.io/solcat-kb-audit/)
 - 💻 [Windows 7 网页仿真桌面](https://solcat1007.github.io/win7-web/) · 10+ 可交互应用
-- 🧰 [mini-tools 纯前端工具集](https://solcat1007.github.io/mini-tools/)
+- 🧰 [mini-tools 纯前端工具与小游戏总站](https://solcat1007.github.io/mini-tools/) · 29 工具 + 14 独立 PWA（含 `miniapps/2048-game/` 等）
 - 🏯 [溯世行 · 国风水墨跑酷](https://solcat1007.github.io/sushixing/)
 - 🎲 [极简禅意小游戏](https://solcat1007.github.io/game-minimal/)
-- 🧠 所有 `*-expert` 专家系统均可在线体验：`https://solcat1007.github.io/<仓库名>/`
+- 🎰 [规则驱动抽奖系统](https://solcat1007.github.io/expert-lottery/)
 
 ## 📊 GitHub Stats
 
@@ -135,5 +137,5 @@ Three.js 3D 中国文旅与全国交通地图（晴途 v3）、国风水墨横�
 ---
 
 <p align="center">
-  所有仓库均带 README 与开源协议；纯前端项目均已部署 GitHub Pages，点击仓库右侧 Website 或访问 <a href="https://solcat1007.github.io/">solcat1007.github.io</a> 即可在线体验。
+  所有公开仓库均带 README、开源协议与自动化验证；前端项目均已部署 GitHub Pages，访问 <a href="https://solcat1007.github.io/">solcat1007.github.io</a> 即可一站检索体验。
 </p>
