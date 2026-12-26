@@ -40,7 +40,7 @@
 自研 SOLCAT 推理内核，完整实现产生式规则系统的核心能力：正向链 / 反向链推理、MYCIN 确定度因子（CF）合成、优先级冲突消解、解释追踪、知识库序列化。目前已形成完整三层体系：
 - **内核层**：Python 推理内核 [`expert-system`](https://github.com/solcat1007/expert-system)（支持 `pip install` 与 CLI Shell）与矩阵统一 `engine.js`
 - **工作台 IDE**：浏览器端可视化规则编辑器与推理沙盒 [`expert-studio`](https://github.com/solcat1007/expert-studio) + 规则驱动抽奖 [`expert-lottery`](https://github.com/solcat1007/expert-lottery)
-- **母版矩阵**：[`solcat-expert-matrix`](https://github.com/solcat1007/solcat-expert-matrix) 唯一权威仓库收拢 **40 个领域专家系统**、**1,003 条产生式规则** 与 **182,400 条衍生案例资料库**（6 个重点领域已扩充至 10,000 条）
+- **母版矩阵**：[`solcat-expert-matrix`](https://github.com/solcat1007/solcat-expert-matrix) 唯一权威仓库收拢 **41 个领域专家系统**、**1,026 条产生式规则** 与 **218,000 条衍生案例资料库**（11 个重点领域已扩充至 10,000 条）
 
 ### 2. 🧪 形式化推理与约束求解实验室（[`solcat-labs`](https://github.com/solcat1007/solcat-labs)）
 将 8 个零第三方依赖的计算机科学形式化引擎收敛于 [`solcat-labs`](https://github.com/solcat1007/solcat-labs)，统一由根目录 `run_all_tests.py` 跨 Python 3.10–3.12 回归测试：
@@ -66,8 +66,8 @@
 
 | 仓库 | 定位与技术亮点 |
 | :--- | :--- |
-| [🧭 solcat1007.github.io](https://github.com/solcat1007/solcat1007.github.io) | 个人开源门户 · 首屏实时 MYCIN 演算台 + 82 项工程模块检索与页内沙盒预览 |
-| [🧠 solcat-expert-matrix](https://github.com/solcat1007/solcat-expert-matrix) | 40 个领域产生式专家系统唯一权威母版（1,003 条规则 · 182,400 条案例 · 全量 CI 验收） |
+| [🧭 solcat1007.github.io](https://github.com/solcat1007/solcat1007.github.io) | 个人开源门户 · 首屏实时 MYCIN 演算台 + 83 项工程模块检索与页内沙盒预览 |
+| [🧠 solcat-expert-matrix](https://github.com/solcat1007/solcat-expert-matrix) | 41 个领域产生式专家系统唯一权威母版（1,026 条规则 · 218,000 条案例 · 双端内核 CI 验收） |
 | [🧪 solcat-labs](https://github.com/solcat1007/solcat-labs) | 8 大零依赖计算机科学推理与形式化验证引擎合集（贝叶斯/Petri/自动机/CSP/Rete/DPLL/审计/MCP） |
 | [🗺️ qingtu-travel-v2](https://github.com/solcat1007/qingtu-travel-v2) | 晴途 v3 · 3D 中国文旅与全国交通地图（Vue 3 + Vite + Three.js，396 景区 + 24 城地铁） |
 | [🏭 expert-studio](https://github.com/solcat1007/expert-studio) | 专家系统可视化工作台 IDE：图形化编辑规则、实时推理沙盒、CLI 工具链 |
@@ -82,7 +82,7 @@
 | [🎲 game-minimal](https://github.com/solcat1007/game-minimal) | 极简禅意 · 6 款白底黑线单文件小游戏 |
 | [🎰 expert-lottery](https://github.com/solcat1007/expert-lottery) | 规则驱动抽奖应用（15 条可审计产生式规则） |
 
-## 🧠 专家系统矩阵（[`solcat-expert-matrix`](https://github.com/solcat1007/solcat-expert-matrix) · 40 领域）
+## 🧠 专家系统矩阵（[`solcat-expert-matrix`](https://github.com/solcat1007/solcat-expert-matrix) · 41 领域）
 
 所有专家目录共用同一套 SOLCAT 推理内核（正向链 / 反向链 / MYCIN CF / 优先级消解 / 解释追踪），规则数与案例数与 `matrix.json` 实时同步：
 
@@ -93,27 +93,28 @@
 | [bicycle-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/bicycle) | 🚲 自行车故障诊断与养护专家系统 | 23 | 10,000 | [camping-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/camping) | 🏕️ 露营装备与故障研判专家系统 | 22 | 3,600 |
 | [car-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/car) | 🚗 汽车故障诊断专家系统 | 32 | 3,600 | [career-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/career) | 💼 IT 职业规划专家系统 | 27 | 3,600 |
 | [chef-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/chef) | 🍳 智能菜谱搭配专家系统 | 28 | 3,600 | [chess-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/chess) | ♟️ 国际象棋局面诊断专家系统 | 28 | 3,600 |
-| [cocktail-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/cocktail) | 🍸 鸡尾酒调制与配方诊断专家系统 | 22 | 3,600 | [coffee-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/coffee) | ☕ 咖啡冲煮诊断专家系统 | 26 | 3,600 |
-| [dba-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/dba) | 🗄️ 数据库故障诊断专家系统 | 26 | 3,600 | [devops-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/devops) | 🛠️ DevOps 故障排查专家系统 | 31 | 10,000 |
-| [emergency-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/emergency) | 🚑 急救处置指导专家系统 | 29 | 3,600 | [financial-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/financial) | 💰 个人理财规划专家系统 | 28 | 3,600 |
-| [fishing-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/fishing) | 🎣 钓鱼鱼情研判专家系统 | 22 | 3,600 | [fitness-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/fitness) | 🏃 健身训练专家系统 | 28 | 3,600 |
-| [language-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/language) | 🈶 外语学习诊断专家系统 | 21 | 3,600 | [legal-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/legal) | ⚖️ 法律咨询专家系统 | 29 | 3,600 |
-| [logic-puzzle-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/logic-puzzle) | 🧩 骑士与骗子 | 21 | 3,600 | [med-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/med) | 🏥 常见症状问诊专家系统 | 26 | 3,600 |
-| [music-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/music) | 🎼 音乐学习诊断专家系统 | 26 | 10,000 | [network-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/network) | 🌐 网络故障诊断专家系统 | 26 | 3,600 |
-| [nutrition-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/nutrition) | 🥗 营养膳食诊断专家系统 | 26 | 3,600 | [pc-build-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/pc-build) | 🖥️ 电脑装机兼容性诊断专家系统 | 22 | 3,600 |
-| [perfume-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/perfume) | 🌸 香水选香与香调诊断专家系统 | 22 | 3,600 | [pet-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/pet) | 🐾 宠物健康问诊专家系统（猫狗） | 26 | 3,600 |
-| [photo-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/photo) | 📷 摄影参数诊断专家系统 | 27 | 10,000 | [plant-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/plant) | 🌱 植物病虫害诊断专家系统 | 26 | 3,600 |
-| [prompt-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/prompt) | 🧠 AI 提示词工程诊断专家系统 | 22 | 3,600 | [psychology-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/psychology) | 🧘 心理调适专家系统 | 27 | 3,600 |
-| [sec-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/sec) | 🔒 网络安全事件研判专家系统 | 25 | 3,600 | [skincare-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/skincare) | 🧴 护肤与皮肤问题诊断专家系统 | 22 | 3,600 |
-| [sleep-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/sleep) | 🌙 睡眠质量诊断专家系统 | 22 | 10,000 | [study-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/study) | 📚 学习方法诊断专家系统 | 27 | 3,600 |
-| [tea-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/tea) | 🍵 茶叶冲泡诊断专家系统 | 26 | 3,600 | [watch-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/watch) | ⌚ 腕表选购与养护诊断专家系统 | 22 | 3,600 |
-| [weather-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/weather) | 🌦️ 天气现象研判专家系统 | 26 | 3,600 | [wine-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/wine) | 🍷 葡萄酒品鉴与侍酒诊断专家系统 | 22 | 3,600 |
+| [cocktail-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/cocktail) | 🍸 鸡尾酒调制与配方诊断专家系统 | 22 | 3,600 | [coffee-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/coffee) | ☕ 咖啡冲煮诊断专家系统 | 26 | 10,000 |
+| [dba-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/dba) | 🗄️ 数据库故障诊断专家系统 | 26 | 10,000 | [devops-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/devops) | 🛠️ DevOps 故障排查专家系统 | 31 | 10,000 |
+| [drone-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/drone) | 🛸 无人机飞行与故障诊断专家系统 | 23 | 10,000 | [emergency-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/emergency) | 🚑 急救处置指导专家系统 | 29 | 3,600 |
+| [financial-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/financial) | 💰 个人理财规划专家系统 | 28 | 3,600 | [fishing-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/fishing) | 🎣 钓鱼鱼情研判专家系统 | 22 | 3,600 |
+| [fitness-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/fitness) | 🏃 健身训练专家系统 | 28 | 3,600 | [language-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/language) | 🈶 外语学习诊断专家系统 | 21 | 3,600 |
+| [legal-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/legal) | ⚖️ 法律咨询专家系统 | 29 | 3,600 | [logic-puzzle-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/logic-puzzle) | 🧩 骑士与骗子 | 21 | 3,600 |
+| [med-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/med) | 🏥 常见症状问诊专家系统 | 26 | 3,600 | [music-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/music) | 🎼 音乐学习诊断专家系统 | 26 | 10,000 |
+| [network-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/network) | 🌐 网络故障诊断专家系统 | 26 | 10,000 | [nutrition-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/nutrition) | 🥗 营养膳食诊断专家系统 | 26 | 3,600 |
+| [pc-build-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/pc-build) | 🖥️ 电脑装机兼容性诊断专家系统 | 22 | 3,600 | [perfume-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/perfume) | 🌸 香水选香与香调诊断专家系统 | 22 | 3,600 |
+| [pet-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/pet) | 🐾 宠物健康问诊专家系统（猫狗） | 26 | 3,600 | [photo-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/photo) | 📷 摄影参数诊断专家系统 | 27 | 10,000 |
+| [plant-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/plant) | 🌱 植物病虫害诊断专家系统 | 26 | 10,000 | [prompt-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/prompt) | 🧠 AI 提示词工程诊断专家系统 | 22 | 3,600 |
+| [psychology-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/psychology) | 🧘 心理调适专家系统 | 27 | 3,600 | [sec-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/sec) | 🔒 网络安全事件研判专家系统 | 25 | 3,600 |
+| [skincare-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/skincare) | 🧴 护肤与皮肤问题诊断专家系统 | 22 | 3,600 | [sleep-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/sleep) | 🌙 睡眠质量诊断专家系统 | 22 | 10,000 |
+| [study-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/study) | 📚 学习方法诊断专家系统 | 27 | 3,600 | [tea-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/tea) | 🍵 茶叶冲泡诊断专家系统 | 26 | 3,600 |
+| [watch-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/watch) | ⌚ 腕表选购与养护诊断专家系统 | 22 | 3,600 | [weather-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/weather) | 🌦️ 天气现象研判专家系统 | 26 | 3,600 |
+| [wine-expert](https://github.com/solcat1007/solcat-expert-matrix/tree/main/experts/wine) | 🍷 葡萄酒品鉴与侍酒诊断专家系统 | 22 | 3,600 | — | — | — | — |
 
 > 以上均为科普 / 教学演示项目，不构成医疗、维修、安全、法律、金融或职业方面的专业建议。
 
 ## 🔗 在线预览（GitHub Pages 实测可用）
 
-- 🧭 **[SOLCAT 推理工坊与开源作品总门户](https://solcat1007.github.io/)** · 实时 MYCIN 演算台 + 82 模块检索预览
+- 🧭 **[SOLCAT 推理工坊与开源作品总门户](https://solcat1007.github.io/)** · 实时 MYCIN 演算台 + 83 模块检索预览
 - 🗺️ [晴途 v3 · 3D 中国文旅与全国交通地图](https://solcat1007.github.io/qingtu-travel-v2/) · Vue 3 + Three.js
 - 💡 [计算机科学 100 个开放问题在线档案与演示台](https://solcat1007.github.io/open-problems-in-cs/) · 100 篇档案 + 6 个交互演示
 - 🏭 [Expert Studio 专家系统可视化工作台](https://solcat1007.github.io/expert-studio/)
