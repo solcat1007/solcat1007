@@ -40,7 +40,7 @@
 自研 SOLCAT 推理内核，完整实现产生式规则系统的核心能力：正向链 / 反向链推理、MYCIN 确定度因子（CF）合成、优先级冲突消解、解释追踪、知识库序列化。目前已形成完整三层体系：
 - **内核层**：Python 推理内核 [`expert-system`](https://github.com/solcat1007/expert-system)（支持 `pip install` 与 CLI Shell）与矩阵统一 `engine.js`
 - **工作台 IDE**：浏览器端可视化规则编辑器与推理沙盒 [`expert-studio`](https://github.com/solcat1007/expert-studio) + 规则驱动抽奖 [`expert-lottery`](https://github.com/solcat1007/expert-lottery)
-- **母版矩阵**：[`solcat-expert-matrix`](https://github.com/solcat1007/solcat-expert-matrix) 唯一权威仓库收拢 **41 个领域专家系统**、**1,026 条产生式规则** 与 **218,000 条衍生案例资料库**（11 个重点领域已扩充至 10,000 条）
+- **母版矩阵**：[`solcat-expert-matrix`](https://github.com/solcat1007/solcat-expert-matrix) 唯一权威仓库收拢 **41 个领域专家系统**、**1,231 条产生式规则** 与 **410,000 条衍生案例资料库**（41 / 41 个领域已全部达成 10,000 条阶段目标）
 
 ### 2. 🧪 形式化推理与约束求解实验室（[`solcat-labs`](https://github.com/solcat1007/solcat-labs)）
 将 8 个零第三方依赖的计算机科学形式化引擎收敛于 [`solcat-labs`](https://github.com/solcat1007/solcat-labs)，统一由根目录 `run_all_tests.py` 跨 Python 3.10–3.12 回归测试：
